@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#EAE9E2">
+  <meta name="description" content="一个安静、低负担的私人空间，帮助你留意此刻，也为生活留下痕迹。">
+  <title>回到此刻</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="回到此刻首页" data-go="home">
+        <span class="brand-mark" aria-hidden="true">◌</span>
+        <span>回到此刻</span>
+      </a>
+      <button class="icon-button" id="header-settings" aria-label="提醒设置" title="提醒设置">☼</button>
+    </header>
+    <main id="app" class="main-content" tabindex="-1"></main>
+    <nav class="bottom-nav" aria-label="主导航">
+      <button class="nav-item active" data-page="home"><span class="nav-icon">⌂</span><span>此刻</span></button>
+      <button class="nav-item" data-page="practice"><span class="nav-icon">✳</span><span>练习</span></button>
+      <button class="nav-item" data-page="record"><span class="nav-icon">＋</span><span>记录</span></button>
+      <button class="nav-item" data-page="timeline"><span class="nav-icon">◷</span><span>时间线</span></button>
+      <button class="nav-item" data-page="archive"><span class="nav-icon">▤</span><span>档案</span></button>
+    </nav>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="practice-dialog" class="practice-dialog">
+    <div id="practice-dialog-content"></div>
+  </dialog>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
